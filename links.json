@@ -2,5 +2,9 @@
   "m5x12-flangebutton": {
     "name": "M5 × 12 mm Flange button head",
     "url": "https://www.amazon.com/dp/B08CC6DW5H"
+  },
+  "m5x12-button": {
+    "name": "M5 × 12 mm Button head",
+    "url": "https://www.amazon.com/dp/B07NVJT9VB"
   }
 }
