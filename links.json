@@ -50,5 +50,9 @@
   "m6x20-flat": {
     "name": "M6 × 20 mm Flat head",
     "url": "https://www.amazon.com/dp/B0BP6VHRY5"
+  },
+  "m6x35-flat": {
+    "name": "M6 × 35 mm Flat head",
+    "url": "https://www.amazon.com/dp/B07PRP71W3"
   }
 }
