@@ -14,5 +14,9 @@
   "m5x12-flange": {
     "name": "M5 × 12 mm Flange hex head",
     "url": "https://www.amazon.com/dp/B0GF6SGTTH"
+  },
+  "m6x10-flange": {
+    "name": "M6 × 10 mm Flange hex head",
+    "url": "https://www.amazon.com/dp/B0GF6SGTTH"
   }
 }
