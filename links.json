@@ -6,5 +6,9 @@
   "m5x12-button": {
     "name": "M5 × 12 mm Button head",
     "url": "https://www.amazon.com/dp/B07NVJT9VB"
+  },
+  "m5x16-flange": {
+    "name": "M5 × 16 mm Flange hex head",
+    "url": "https://www.amazon.com/dp/B08JHXV7YB"
   }
 }
