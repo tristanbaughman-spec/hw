@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Hardware link</title>
+<style>body { font: 18px/1.5 system-ui, sans-serif; margin: 20vh auto 0; max-width: 28rem; padding: 0 20px; color: #1c2024; background: #fff; }</style>
+</head>
+<body>
+<p id="message">Opening the product page…</p>
+<script>
+// Printed QR codes open this page as #item-code. links.json says where each code goes right now.
+async function go() {
+  const say = text => { document.getElementById('message').textContent = text; };
+  let code = location.hash.slice(1);
+  try { code = decodeURIComponent(code); } catch {}
+  if (!code) return say('Scan a hardware label to open its product page.');
+  try {
+    const res = await fetch('links.json?t=' + Date.now(), { cache: 'no-store' });
+    if (!res.ok) throw new Error();
+    const links = await res.json();
+    const item = Object.prototype.hasOwnProperty.call(links, code) ? links[code] : null;
+    if (!item) return say(`No link is on file for "${code}".`);
+    if (!/^https?:\/\//i.test(item.url)) return say(`${item.name} has no product link yet.`);
+    location.replace(item.url);
+  } catch {
+    say('Could not load the links. Check your connection and scan again.');
+  }
+}
+addEventListener('hashchange', go);
+go();
+</script>
+</body>
+</html>
