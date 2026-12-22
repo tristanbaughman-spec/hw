@@ -46,5 +46,9 @@
   "m5-nut": {
     "name": "M5 Hex nut",
     "url": "https://www.amazon.com/dp/B0CQJHJ745"
+  },
+  "m6x20-flat": {
+    "name": "M6 × 20 mm Flat head",
+    "url": "https://www.amazon.com/dp/B0BP6VHRY5"
   }
 }
